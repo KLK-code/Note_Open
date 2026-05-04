@@ -1,0 +1,80 @@
+/.obsidian
+
+# =========================================================
+# 2. VS Code & JetBrains 彻底封杀区 (包含所有子目录)
+# =========================================================
+# 彻底忽略所有层级的 .vscode 文件夹
+**/.vscode/
+# 忽略 VSCode 本地历史记录插件产生的临时文件夹
+**/.history/
+# 忽略 VSCode 工作区文件
+*.code-workspace
+
+# JetBrains IDE 拦截
+.idea/
+*.iws
+*.iml
+*.ipr
+.navigation/
+
+
+# =========================================================
+# 4. 编译产物与代码运行临时文件 (针对数据结构、物理模拟等代码)
+# =========================================================
+# 文件夹类产物
+bin/
+build/
+build_exes/
+out/
+obj/
+gen/
+bin-debug/
+bin-release/
+cmake-build-*/
+__pycache__/
+.venv/
+venv/
+*.dSYM/
+
+# 文件类产物 (拦截所有 C/C++/Java/Python 编译结果和 CodeRunner 临时文件)
+*.o
+*.out
+*.exe
+*.class
+*.pyc
+tempCodeRunnerFile.*
+
+# =========================================================
+# 5. 跨平台与系统垃圾文件防御
+# =========================================================
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================================================
+# 6. 软件与同步工具暗坑
+# =========================================================
+*.log
+*.sql
+*.sqlite
+*.dmp
+*.tmp
+*.bak
+*.swp
+.thumbnails/
+.thumdata*
+*.sync-conflict-*
+*冲突*
+
+# Flash/移动端执行文件
+*.swf
+*.air
+*.ipa
+*.apk
+
+
+*.dat
